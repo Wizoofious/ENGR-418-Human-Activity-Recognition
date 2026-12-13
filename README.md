@@ -6,7 +6,7 @@ Human activity recognition using machine learning and smartphone sensor data.
 
 **ENGR 418: Applied Machine Learning for Engineers**  
 University of British Columbia, Okanagan Campus  
-Fall 2026
+December 2026
 
 ## Project Overview
 
@@ -73,14 +73,14 @@ The notebook also generates confusion matrices for both models and demonstrates 
 |---|---:|---:|
 | Classification Algorithm | Logistic Regression | RBF SVM |
 | Number of Features | 192 | 561 |
-| Training Accuracy | 98.08% | 99.52% |
-| Mean Validation Accuracy | 91.09% | 90.61% |
+| Training Accuracy | 98.10% | 99.52% |
+| Mean Validation Accuracy | 91.17% | 90.61% |
 | Validation Macro-F1 | 0.9093 | 0.9042 |
-| Testing Accuracy | 93.48% | 95.52% |
+| Testing Accuracy | 94.16% | 95.52% |
 | Testing Macro-F1 | 0.9349 | 0.9546 |
 | Correct Test Predictions | 2,755 | 2,815 |
 | Incorrect Test Predictions | 192 | 132 |
-| Saved Model Size | 18.6 KiB | 6,467.74 KiB |
+| Saved Model Size | 18.58 KiB | 6,467.74 KiB |
 | Validation Accuracy-Size Score | 86.87 | 77.95 |
 | Testing Accuracy-Size Score | 89.27 | 82.86 |
 
@@ -100,7 +100,7 @@ Both models experienced difficulties distinguishing between sitting and standing
 
 ### Model Complexity
 
-The Heavy model required approximately 348 times the storage of the Lite model while achieving a testing accuracy only 2.04 percentage points higher. The Lite model also achieved a higher accuracy-size score during both validation and testing.
+The Heavy model required approximately 348 times the storage of the Lite model while achieving a testing accuracy only 1.36 percentage points higher. The Lite model also achieved a higher accuracy-size score during both validation and testing.
 
 ## Conclusions
 
@@ -117,13 +117,13 @@ Further research involving this project could involve adapting and testing both 
 - `ENGR418_Model_final.ipynb`: Complete machine learning source code.
 - `HAR_data.csv`: Compiled human activity recognition dataset.
 - `results/`: Experimental results, performance comparisons, and confusion matrices.
-
+- Note: Project Technical Report is not included in this repository to avoid publicly publishing graded school documents.
 
 ## Project Contributors
 
-- Ashton Onufreychuk Lavigne
-- Jaiden Bednar
-- Simon Dunn
+- Ashton Onufreychuk Lavigne, UBCO
+- Jaiden Bednar, UBCO
+- Simon Dunn, UBCO
 
 ## Dataset Reference
 
